@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artificial Intelligence | The Rapid Rise of Artificial Intelligence & Supersonic Growth</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Chithaa AI: Explore the fast growth, real-world impact, and future of Artificial Intelligence. Educational guide on AI implementations in healthcare, finance, and more.">
+    <meta name="keywords"
+        content="Artificial Intelligence Growth, Future of AI, AI Implementations, AI Technology Trends, Supersonic AI, Chithaa Madanayake">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="style.css?v=2.2">
+</head>
+
+<body class="no-scroll">
+    <!-- Custom Cursor -->
+    <div id="cursor"></div>
+    <div id="cursor-follower"></div>
+
+    <!-- Splash Screen -->
+    <div id="splash-screen">
+        <div class="splash-content">
+            <div class="splash-logo">
+                <div class="logo-icon-wrap">
+                    <svg class="logo-svg" viewBox="0 0 100 100">
+                        <path d="M50 10 L90 30 L90 70 L50 90 L10 70 L10 30 Z" fill="none" stroke="currentColor"
+                            stroke-width="2" />
+                        <circle cx="50" cy="50" r="15" fill="currentColor">
+                            <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite" />
+                        </circle>
+                    </svg>
+                </div>
+                <span class="text-accent">Artificial </span>Intelligence
+            </div>
+            <div class="loader">
+                <div class="loader-bar"></div>
+            </div>
+            <p class="loader-text">Syncing Neural Networks...</p>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar glass">
+        <div class="container container-nav">
+            <div class="logo">
+                <svg class="logo-svg-nav" viewBox="0 0 100 100">
+                    <path d="M50 10 L90 30 L90 70 L50 90 L10 70 L10 30 Z" fill="none" stroke="#00f3ff"
+                        stroke-width="5" />
+                    <circle cx="50" cy="50" r="15" fill="#00f3ff" />
+                </svg>
+                <span class="text-accent">Artificial</span>Intelligence
+            </div>
+            <ul class="nav-links">
+                <li><a href="#intro" class="nav-link-hover">Introduction</a></li>
+                <li><a href="#growth" class="nav-link-hover">AI Growth</a></li>
+                <li><a href="#implementations" class="nav-link-hover">Implementations</a></li>
+                <li><a href="#stats" class="nav-link-hover">Statistics</a></li>
+                <li><a href="#future" class="nav-link-hover">The Future</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-bg-wrapper">
+            <div class="hero-parallax-img" style="background-image: url('ai_growth_hero_premium_1772383870226.png')">
+            </div>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content text-center reveal">
+            <div class="pill-badge floating">Supersonic Paradigm v2.0</div>
+            <h1 class="hero-title title-glow reveal">The Amazing World <br>of <span class="text-accent">AI</span></h1>
+            <p class="text-elevated reveal">Learning how computers are becoming smart.</p>
+            <p class="hero-intro reveal">Welcome to Artificial Intelligence. Below, we explain how AI is growing and
+                changing our
+                world in a very simple way.</p>
+            <div class="hero-btns">
+                <a href="#intro" class="btn btn-primary btn-glow">Discover Knowledge</a>
+                <a href="#stats" class="btn btn-outline">Analyze Growth</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <p>Scroll to Explore</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Introduction -->
+        <section id="intro" class="section">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <h2 class="h2">What is <span class="text-accent">AI?</span></h2>
+                    <div class="underline mx-auto"></div>
+                </div>
+                <div class="grid grid-2 reveal">
+                    <div class="content">
+                        <p class="lead">Artificial Intelligence (AI) means making computers smart, just like people.</p>
+                        <p>Most computers only follow simple rules. But AI can learn from its mistakes and get better
+                            over time. It is like a computer that has a "brain" to solve puzzles on its own.</p>
+                        <p><strong>Common examples of AI:</strong></p>
+                        <div class="intro-cards grid grid-3">
+                            <div class="mini-card glass-card">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                                <p>Chat Bots</p>
+                            </div>
+                            <div class="mini-card glass-card">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                    <polyline points="21 15 16 10 5 21"></polyline>
+                                </svg>
+                                <p>Photo Filters</p>
+                            </div>
+                            <div class="mini-card glass-card">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                <p>Recommendations</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="visual-wrap flex-center">
+                        <div class="visual-brain-glow">
+                            <span class="brain-emoji">🧠</span>
+                            <div class="ring"></div>
+                            <div class="ring"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Fast Growth of AI -->
+        <section id="growth" class="section bg-dim">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <h2 class="h2">Growing <span class="text-accent">Super Fast</span></h2>
+                    <p class="section-subtitle">Why everyone is talking about AI today.</p>
+                </div>
+                <div class="grid grid-3 reveal">
+                    <div class="feature-box glass-card tilt-card">
+                        <div class="icon-box pulse">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                        </div>
+                        <h3>Fast Tools</h3>
+                        <p>Apps like ChatGPT help you write and learn in seconds.</p>
+                    </div>
+                    <div class="feature-box glass-card tilt-card">
+                        <div class="icon-box pulse">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                                <polyline points="17 6 23 6 23 12"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Big Data</h3>
+                        <p>AI learns from millions of books and photos very quickly.</p>
+                    </div>
+                    <div class="feature-box glass-card tilt-card">
+                        <div class="icon-box pulse">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                            </svg>
+                        </div>
+                        <h3>Always Ready</h3>
+                        <p>AI is in almost every app on your phone today.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Implementations -->
+        <section id="implementations" class="section">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <h2 class="h2">AI in the <span class="text-accent">Real World</span></h2>
+                    <p class="section-subtitle">How AI helps doctors, teachers, and heroes.</p>
+                </div>
+                <div class="grid grid-3 reveal">
+                    <!-- Healthcare -->
+                    <div class="impl-card glass-card luxury-card premium-hover">
+                        <div class="card-img-top" style="background: linear-gradient(45deg, #030712, #25f7ca)">
+                            <div class="card-overlay-icon">🩺</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Helping Doctors</h3>
+                            <p>AI helps doctors find sickness early by looking at X-rays. It can see things that human
+                                eyes might miss.</p>
+                        </div>
+                    </div>
+                    <!-- Finance -->
+                    <div class="impl-card glass-card luxury-card premium-hover">
+                        <div class="card-img-top" style="background: linear-gradient(45deg, #0f172a, #7000ff)">
+                            <div class="card-overlay-icon">💰</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Safe Shopping</h3>
+                            <p>AI watches your bank transactions. If a thief tries to use your card, AI blocks it
+                                immediately.</p>
+                        </div>
+                    </div>
+                    <!-- Education -->
+                    <div class="impl-card glass-card luxury-card premium-hover">
+                        <div class="card-img-top" style="background: linear-gradient(45deg, #0f172a, #00f3ff)">
+                            <div class="card-overlay-icon">🎓</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Smart Learning</h3>
+                            <p>AI acts like a personal tutor. It explains hard math problems in a way that YOU can
+                                understand.</p>
+                        </div>
+                    </div>
+                    <!-- Cybersecurity -->
+                    <div class="impl-card glass-card luxury-card premium-hover">
+                        <div class="card-img-top" style="background: linear-gradient(45deg, #030712, #f72585)">
+                            <div class="card-overlay-icon">🛡️</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Cyber Guards</h3>
+                            <p>AI protects the internet. It stops bad people from breaking into computers and stealing
+                                secrets.</p>
+                        </div>
+                    </div>
+                    <!-- Robotics -->
+                    <div class="impl-card glass-card luxury-card premium-hover">
+                        <div class="card-img-top" style="background: linear-gradient(45deg, #030712, #2925f7)">
+                            <div class="card-overlay-icon">🤖</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Work Robots</h3>
+                            <p>Robots use AI to see and pick up items. They help build cars and phones very fast and
+                                safely.</p>
+                        </div>
+                    </div>
+                    <!-- Social Media -->
+                    <div class="impl-card glass-card luxury-card premium-hover">
+                        <div class="card-img-top" style="background: linear-gradient(45deg, #030712, #bc13fe)">
+                            <div class="card-overlay-icon">📱</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Happy Feeds</h3>
+                            <p>AI learns what you like to watch on TikTok or YouTube. It tries to show you videos that
+                                make you happy.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Statistics & Charts -->
+        <section id="stats" class="section bg-dim">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <h2 class="h2">The AI <span class="text-accent">Growth Path</span></h2>
+                    <p class="section-subtitle">Looking at how the AI world is getting bigger.</p>
+                </div>
+                <div class="charts-row reveal">
+                    <div class="chart-wrapper glass-card">
+                        <h3>Money spent on AI ($ Billions)</h3>
+                        <canvas id="marketChart"></canvas>
+                    </div>
+                    <div class="chart-wrapper glass-card">
+                        <h3>New AI Projects Growing</h3>
+                        <canvas id="investChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Future -->
+        <section id="future" class="section">
+            <div class="container text-center reveal">
+                <div class="section-header">
+                    <h2 class="h2">A <span class="text-accent">Smart Future</span></h2>
+                    <p class="section-subtitle">What happens next?</p>
+                </div>
+                <div class="glass-card future-box mx-auto neon-border">
+                    <p class="lead">By 2030, AI will be everywhere! It will help us fix the weather, drive cars by
+                        itself, and help people live longer. The best part is that AI and humans will work together like
+                        one big team.</p>
+                    <p>It is not humans vs. robots—it is humans and robots making the world better for everyone.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Premium Footer with Socials -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <svg class="logo-svg-nav" viewBox="0 0 100 100" style="width: 40px; height: 40px;">
+                            <path d="M50 10 L90 30 L90 70 L50 90 L10 70 L10 30 Z" fill="none" stroke="#00f3ff"
+                                stroke-width="5" />
+                            <circle cx="50" cy="50" r="15" fill="#00f3ff" />
+                        </svg>
+                        <span class="text-accent">Artificial</span>Intelligence
+                    </div>
+                    <p class="footer-desc">Crafted by Chithaa Madanayake. A vision into the supersonic future of
+                        Artificial Intelligence and global digital transformation.</p>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/chithaa-mithmaa-madanayake-a3814a293/" target="_blank"
+                            class="social-icon" title="LinkedIn">IN</a>
+                        <a href="https://github.com/ChithaaMadanayake" target="_blank" class="social-icon"
+                            title="Github">GH</a>
+                        <a href="https://www.instagram.com/_here_cta___/#" target="_blank" class="social-icon"
+                            title="Instagram">IG</a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Ecosystem</h4>
+                    <ul>
+                        <li><a href="#home">Home Base</a></li>
+                        <li><a href="#intro">Foundation</a></li>
+                        <li><a href="#growth">The Curve</a></li>
+                        <li><a href="#implementations">Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://github.com/ChithaaMadanayake" target="_blank">Git Repository</a></li>
+                        <li><a href="https://www.linkedin.com/in/chithaa-mithmaa-madanayake-a3814a293/"
+                                target="_blank">Career Network</a></li>
+                        <li><a href="#">Contact Unit</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Contact Me</h4>
+                    <p>Send a quick message directly to my unit.</p>
+                    <form class="newsletter-form" id="contact-form">
+                        <input type="email" id="contact-email" placeholder="Your Email" required>
+                        <input type="text" id="contact-msg" placeholder="Your Message" required
+                            style="background: transparent; border: none; padding: 0 20px; color: #fff; flex: 2; outline: none;">
+                        <button type="submit" class="btn btn-primary btn-sm">Send</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Chithaa Madanayake. All Rights Reserved. Designed for the Supersonic Era.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=2.2"></script>
+</body>
+
+</html>
